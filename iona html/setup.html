@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete setup · IONA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="setup.css">
+</head>
+<body>
+
+    <div class="device-screen setup-screen">
+        <!-- Верхняя шапка -->
+        <header class="setup-topbar">
+            <a href="index.html" class="circle-btn back-btn" aria-label="Back">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+            </a>
+            <h1 class="topbar-title">Complete setup</h1>
+        </header>
+
+        <!-- Главная карточка -->
+        <main class="setup-main-card">
+            <!-- Верхняя строка: Reminder + Toggle -->
+            <div class="card-top-row">
+                <span class="reminder-label">Reminder</span>
+                <label class="reminder-switch">
+                    <input type="checkbox" id="reminder-toggle" checked>
+                    <span class="switch-slider">
+                        <span class="switch-txt on-txt">On</span>
+                        <span class="switch-txt off-txt">Off</span>
+                    </span>
+                </label>
+            </div>
+
+            <!-- Центральный фокус -->
+            <!-- Центральный фокус с динамической лентой -->
+            <div class="hours-focus-area">
+                <div class="aura-vignette"></div>
+
+                <!-- Роллер цифры часов -->
+                <div class="hours-display-slot">
+                    <div class="hours-num" id="hours-val">11</div>
+                </div>
+                <span class="hours-sub">hours</span>
+
+                <!-- Интерактивная лента-линейка -->
+                <div class="ruler-viewport" id="ruler-viewport">
+                    <!-- Неподвижная центральная золотая стрелка-маркер -->
+                    <div class="ruler-pointer"></div>
+
+                    <!-- Бесконечно прокручиваемая лента делений -->
+                    <div class="ruler-tape" id="ruler-tape"></div>
+                </div>
+
+                <div class="ruler-dots">
+                    <span class="r-dot active"></span>
+                    <span class="r-dot"></span>
+                    <span class="r-dot"></span>
+                    <span class="r-dot"></span>
+                </div>
+            </div>
+
+            <!-- Блок времени и поворотный диск -->
+            <div class="card-bottom-controls">
+                <div class="time-date-block">
+                    <div class="date-col">
+                        <span class="day-str">tue</span>
+                        <span class="day-num dot-matrix">25</span>
+                    </div>
+
+                    <div class="time-col">
+                        <div class="time-item">
+                            <span class="pie-icon white-pie"></span>
+                            <span class="time-num">10</span>
+                        </div>
+                        <div class="time-item">
+                            <span class="pie-icon pink-pie"></span>
+                            <span class="time-num">00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rotary-dial-wrap" id="rotary-dial">
+                    <div class="dial-ticks-ring"></div>
+                    <div class="dial-knob">
+                        <span class="dial-pin"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Исправленная кнопка -->
+            <button class="start-tracking-btn" id="start-btn">
+                <span>Start tracking</span>
+                <span class="plus-icon-circle">+</span>
+            </button>
+        </main>
+    </div>
+
+    <script src="setup.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
-    "name": "flater_iona",
-    "short_name": "flater_iona",
+    "name": "iona",
+    "short_name": "iona",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

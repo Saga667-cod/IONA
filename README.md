@@ -1,4 +1,4 @@
-# flater_iona
+# iona
 
 A new Flutter project.
 
